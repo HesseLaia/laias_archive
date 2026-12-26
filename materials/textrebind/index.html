@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TextRebind · 从纸页到阅读</title><link rel="stylesheet" href="comparison.css"><script defer src="assets/cases.js"></script><script defer src="comparison.js"></script></head>
+<body>
+<header><a class="brand" href="index.html">TextRebind <small>数字出版实验</small></a><nav><a href="https://github.com/HesseLaia/TextRebind">GitHub</a> · <a href="original.html">原创样例</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow">《做哲学》第一章 · 真实案例</p><h1>让内容离开纸页，<br>让阅读适应屏幕。</h1><p class="lede">左侧保留扫描版的固定布局，右侧呈现已制作EPUB中的同一份内容。调整宽度与字号，观察文字如何重新流动。</p><p class="muted">右侧为浏览器HTML重排预览，不是EPUB阅读器实机画面。</p></section>
+<section aria-label="转换对比">
+<div class="tabs" role="group" aria-label="选择案例"><button data-case="activity" aria-pressed="true">双栏学习活动</button><button data-case="summary" aria-pressed="false">长段落总结</button></div>
+<div class="context" aria-live="polite"><h2 id="case-title"></h2><p id="case-explanation"></p></div>
+<div class="panes">
+<section class="pane" aria-labelledby="source-title"><div class="pane-heading"><h3 id="source-title">扫描版局部</h3><span id="location"></span></div><div class="toolbar"><label for="zoom">图像缩放</label><input id="zoom" type="range" min="100" max="200" step="25" value="100"><output id="zoom-value" for="zoom">100%</output><a id="image-link" target="_blank" rel="noopener">单独查看原图</a></div><div class="scan-stage"><img id="scan" alt=""></div><p class="caption">原始扫描图的局部裁切。放大时字与字的相对位置保持不变。</p></section>
+<section class="pane" aria-labelledby="result-title"><div class="pane-heading"><h3 id="result-title">可重排阅读稿</h3><span>来自完整章 EPUB</span></div><div class="toolbar"><label for="width">宽度</label><select id="width"><option value="390">手机 · 390px</option><option value="640">平板 · 640px</option></select><label for="font">字号</label><input id="font" type="range" min="16" max="26" value="18"><output id="font-value" for="font">18px</output></div><div class="reader-stage"><article id="reader"></article></div><p class="caption">宽度为预览上限，会随可用空间缩小。未模拟设备分页与弹出脚注。</p></section>
+</div></section>
+<section class="editorial"><p class="eyebrow">编辑工作的所在</p><h2>留下的是关系，不是坐标。</h2><div class="decisions"><div><h3>恢复阅读顺序</h3><p>学习活动从纸面双栏变为连续列表。导语、题号与结尾追问仍属于同一个模块。</p></div><div><h3>保持内容边界</h3><p>总结拥有独立语义容器。字号和宽度变化后，三段正文仍是完整的教学单元。</p></div><div><h3>分开检验质量</h3><p>原图用于核对，审计检查结构，真实阅读器检验体验。网页对照覆盖其中一部分。</p></div></div></section>
+<aside><h2>节选出处与说明</h2><p>原文及扫描局部出自希克《做哲学：88个思想实验中的哲学导论》第一章：PDF第35页（印刷第12页）的学习活动，以及PDF第49页（印刷第26页）的总结。右侧直接提取本项目完整章v0.2的对应XHTML，未另写或扩充原文。</p><p>书籍节选及扫描图的权利属于相应权利人，不适用本仓库MIT许可。本页仅展示两处转换案例，未提供原书PDF或整章EPUB下载。原项目没有逐字人工终校的完成记录。</p></aside>
+</main><footer>TextRebind · 复杂教材的语义重建 <a href="https://github.com/HesseLaia/TextRebind/blob/main/docs/case-study.md">阅读项目复盘</a></footer>
+<noscript>此对照需要JavaScript加载节选。请启用JavaScript，或查看原创样例。</noscript>
+</body></html>
